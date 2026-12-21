@@ -91,7 +91,7 @@ Then run `python3 plot_cf.py`.
 | Track 1.3M, free | 2.063 | 0.0163 | 0.0055 | 0.0108 | 0.297 |
 | Model 0.5M, tripped | 1.879 | 0.0294 | 0.0100 | 0.0194 | 0.05 (forced) |
 
-![Polar comparison](s1223_reynolds.png)
+![Polar comparison](s1223/s1223_reynolds.png)
 
 ## Findings
 
