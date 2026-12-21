@@ -4,7 +4,7 @@
 
 This is part of a weekly series of small F1 and aerodynamics studies done with [XFOIL](https://web.mit.edu/drela/Public/web/xfoil/).
 
-![Cf comparison](cf_compare.png)
+![Cf comparison](s1223/cf_compare.png)
 
 ## Background
 
